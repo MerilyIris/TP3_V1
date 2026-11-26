@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "niveau": "facile",
+    "enonce": "Quel mot-clé utilise-t-on pour définir une fonction en Python ?",
+    "choix": ["1. function", "2. def", "3. fun", "4. define"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 2,
+    "niveau": "facile",
+    "enonce": "Quel type de données est utilisé pour stocker du texte en Python ?",
+    "choix": ["1. int", "2. float", "3. str", "4. bool"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 3,
+    "niveau": "facile",
+    "enonce": "Quel opérateur utilise-t-on pour faire une affectation de variable en Python ?",
+    "choix": ["1. ==", "2. =", "3. :=", "4. ->"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 4,
+    "niveau": "facile",
+    "enonce": "Quelle fonction permet d'afficher du texte à la console en Python ?",
+    "choix": ["1. echo()", "2. write()", "3. print()", "4. display()"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 5,
+    "niveau": "facile",
+    "enonce": "Comment écrit-on un commentaire sur une seule ligne en Python ?",
+    "choix": ["1. // Commentaire", "2. # Commentaire", "3. /* Commentaire */", "4. -- Commentaire"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 6,
+    "niveau": "facile",
+    "enonce": "Quel est le résultat de l'opération 10 % 3 en Python ?",
+    "choix": ["1. 3", "2. 3.33", "3. 1", "4. 0"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 7,
+    "niveau": "facile",
+    "enonce": "Quelle fonction permet de connaître la longueur d'une liste en Python ?",
+    "choix": ["1. size()", "2. length()", "3. count()", "4. len()"],
+    "bonne_reponse": 4
+  },
+  {
+    "id": 8,
+    "niveau": "facile",
+    "enonce": "Comment démarre-t-on un bloc conditionnel en Python ?",
+    "choix": ["1. if", "2. when", "3. case", "4. condition"],
+    "bonne_reponse": 1
+  },
+  {
+    "id": 9,
+    "niveau": "facile",
+    "enonce": "Quel type de valeur renvoie l'expression 5 > 3 ?",
+    "choix": ["1. int", "2. str", "3. bool", "4. float"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 10,
+    "niveau": "facile",
+    "enonce": "Quelle structure de boucle utilise-t-on généralement pour répéter un bloc un nombre indéterminé de fois tant qu'une condition est vraie ?",
+    "choix": ["1. for", "2. while", "3. repeat", "4. loop"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 11,
+    "niveau": "moyen",
+    "enonce": "Quelle méthode permet d'ajouter un élément à la fin d'une liste ?",
+    "choix": ["1. add()", "2. append()", "3. insert()", "4. push()"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 12,
+    "niveau": "moyen",
+    "enonce": "Comment accède-t-on à la valeur d'une clé dans un dictionnaire ?",
+    "choix": ["1. dictionnaire[cle]", "2. dictionnaire(cle)", "3. dictionnaire.cle", "4. dictionnaire{cle}"],
+    "bonne_reponse": 1
+  },
+  {
+    "id": 13,
+    "niveau": "moyen",
+    "enonce": "Quel bloc d'instructions gère les erreurs en Python ?",
+    "choix": ["1. catch...throw", "2. try...except", "3. error...handle", "4. on...error"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 14,
+    "niveau": "moyen",
+    "enonce": "Quelle méthode permet de retirer et de retourner le dernier élément d'une liste ?",
+    "choix": ["1. remove()", "2. delete()", "3. pop()", "4. drop()"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 15,
+    "niveau": "moyen",
+    "enonce": "Comment convertit-on une chaîne de caractères représentant un nombre en entier ?",
+    "choix": ["1. str()", "2. int()", "3. float()", "4. parse()"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 16,
+    "niveau": "moyen",
+    "enonce": "Quel module Python doit-on importer pour lire et écrire des fichiers JSON ?",
+    "choix": ["1. file", "2. text", "3. json", "4. data"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 17,
+    "niveau": "moyen",
+    "enonce": "Quelle fonction génère une séquence de nombres souvent utilisée dans une boucle for ?",
+    "choix": ["1. sequence()", "2. range()", "3. list()", "4. series()"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 18,
+    "niveau": "moyen",
+    "enonce": "Comment obtient-on toutes les clés d'un dictionnaire sous forme de liste ?",
+    "choix": ["1. dictionnaire.keys()", "2. dictionnaire.values()", "3. dictionnaire.items()", "4. dictionnaire.get_all()"],
+    "bonne_reponse": 1
+  },
+  {
+    "id": 19,
+    "niveau": "moyen",
+    "enonce": "Quelle méthode de chaîne permet de transformer tout un texte en minuscules ?",
+    "choix": ["1. tolower()", "2. lower()", "3. case_down()", "4. small()"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 20,
+    "niveau": "moyen",
+    "enonce": "Quel mot-clé utilise-t-on pour renvoyer un résultat depuis une fonction ?",
+    "choix": ["1. send", "2. output", "3. return", "4. give"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 21,
+    "niveau": "difficile",
+    "enonce": "Quel module Python importe-t-on pour manipuler des objets temporels et des dates ?",
+    "choix": ["1. time", "2. calendar", "3. datetime", "4. clock"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 22,
+    "niveau": "difficile",
+    "enonce": "Quel module intègre-t-on pour travailler avec des expressions régulières (Regex) ?",
+    "choix": ["1. regex", "2. pattern", "3. re", "4. match"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 23,
+    "niveau": "difficile",
+    "enonce": "Quelle fonction permet d'exécuter une fonction sur chaque élément d'une liste de manière élégante ?",
+    "choix": ["1. apply()", "2. map()", "3. filter()", "4. transform()"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 24,
+    "niveau": "difficile",
+    "enonce": "Comment appelle-t-on une petite fonction anonyme définie sur une seule ligne avec le mot-clé éponyme ?",
+    "choix": ["1. Fonction delta", "2. Fonction lambda", "3. Fonction alpha", "4. Fonction omega"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 25,
+    "niveau": "difficile",
+    "enonce": "Quel mode d'ouverture de fichier utilise-t-on pour ajouter du texte à la fin d'un fichier existant sans l'écraser ?",
+    "choix": ["1. 'w'", "2. 'r'", "3. 'a'", "4. 'x'"],
+    "bonne_reponse": 3
+  },
+  {
+    "id": 26,
+    "niveau": "difficile",
+    "enonce": "Quelle exception est levée en Python lorsqu'on essaie d'accéder à une clé qui n'existe pas dans un dictionnaire ?",
+    "choix": ["1. IndexError", "2. KeyError", "3. ValueException", "4. DictError"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 27,
+    "niveau": "difficile",
+    "enonce": "Que fait la fonction `any()` lorsqu'elle est appliquée à un itérable de booléens ?",
+    "choix": ["1. Renvoie True si au moins un élément est Vrai", "2. Renvoie True si tous les éléments sont Vrais", "3. Inverse tous les booléens", "4. Compte le nombre de True"],
+    "bonne_reponse": 1
+  },
+  {
+    "id": 28,
+    "niveau": "difficile",
+    "enonce": "Comment peut-on copier superficiellement une liste en Python de manière classique ?",
+    "choix": ["1. liste.copy() ou list(liste)", "2. liste.clone()", "3. duplicate(liste)", "4. liste.dupe()"],
+    "bonne_reponse": 1
+  },
+  {
+    "id": 29,
+    "niveau": "difficile",
+    "enonce": "Quel module Python intègre des fonctions mathématiques avancées comme la racine carrée (`sqrt`) ?",
+    "choix": ["1. mathematics", "2. math", "3. calc", "4. algebra"],
+    "bonne_reponse": 2
+  },
+  {
+    "id": 30,
+    "niveau": "difficile",
+    "enonce": "Quelle est la particularité d'un ensemble (`set`) par rapport à une liste en Python ?",
+    "choix": ["1. Il conserve l'ordre d'insertion", "2. Il ne contient que des valeurs uniques", "3. Il ne peut contenir que des chiffres", "4. Il est modifiable mais non itérable"],
+    "bonne_reponse": 2
+  }
+]
